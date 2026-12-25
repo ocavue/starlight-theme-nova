@@ -23,7 +23,7 @@
   "devDependencies": {
     "@ocavue/tsconfig": "^0.7.1",
     "@playwright/test": "^1.62.1",
-    "@sindresorhus/slugify": "^3.0.1",
+    "@sindresorhus/slugify": "^4.0.1",
     "astro-minify-html-swc": "^0.1.12"
   }
 }
