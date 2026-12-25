@@ -3,42 +3,40 @@ const { hasSidebar } = Astro.locals.starlightRoute
 ---
 
 <div class="flex min-h-screen flex-col">
-  <header
-    class="fixed inset-0 z-(--sl-z-index-navbar) box-border h-(--sl-nav-height) w-full border-0 border-b border-solid border-(--sl-color-hairline) bg-(--sl-color-bg-nav) px-(--sl-nav-pad-x) py-(--sl-nav-pad-y) backdrop-blur"
-  >
+  <header class="fixed inset-0 z-(--sl-z-index-navbar) box-border h-(--sl-nav-height) w-full border-0 border-b border-solid border-(--sl-color-hairline) bg-(--sl-color-bg-nav) px-(--sl-nav-pad-x) py-(--sl-nav-pad-y) backdrop-blur">
     <slot name="header" />
   </header>
-  {
-    hasSidebar && (
-      <nav
-        class="sidebar print:hidden"
-        aria-label={Astro.locals.t('sidebarNav.accessibleLabel')}
-        id="nova-sidebar-nav"
+  {hasSidebar && (
+    <nav
+      class="sidebar print:hidden"
+      aria-label={Astro.locals.t('sidebarNav.accessibleLabel')}
+      id="nova-sidebar-nav"
+    >
+      <div
+        id="starlight__sidebar"
+        class:list={[
+          'nova-scroll-container',
+
+          'invisible md:visible [body[data-mobile-menu-expanded]_&]:max-md:visible',
+
+          'fixed top-(--sl-nav-height) bottom-0 left-0 z-(--sl-z-index-menu) overflow-y-auto border-0 border-solid border-(--sl-color-hairline) bg-(--sl-color-black) max-md:w-full md:w-(--sl-sidebar-width) md:border-r',
+        ]}
       >
         <div
-          id="starlight__sidebar"
           class:list={[
-            'nova-scroll-container',
-
-            'invisible md:visible [body[data-mobile-menu-expanded]_&]:max-md:visible',
-
-            'fixed top-(--sl-nav-height) bottom-0 left-0 z-(--sl-z-index-menu) overflow-y-auto border-0 border-solid border-(--sl-color-hairline) bg-(--sl-color-black) max-md:w-full md:w-(--sl-sidebar-width) md:border-r',
+            // The class name `sidebar-content` is used here: https://github.com/withastro/starlight/blob/5387d33b9644900afd61651b8287503698cdb065/packages/starlight/user-components/Badge.astro#L77
+            'sidebar-content',
+            'flex h-full min-h-max flex-col px-(--sl-sidebar-pad-x) py-4',
           ]}
         >
-          <div
-            class:list={[
-              // The class name `sidebar-content` is used here: https://github.com/withastro/starlight/blob/5387d33b9644900afd61651b8287503698cdb065/packages/starlight/user-components/Badge.astro#L77
-              'sidebar-content',
-              'flex h-full min-h-max flex-col px-(--sl-sidebar-pad-x) py-4',
-            ]}
-          >
-            <slot name="sidebar" />
-          </div>
+          <slot name="sidebar" />
         </div>
-      </nav>
-    )
-  }
-  <div class="main-frame"><slot /></div>
+      </div>
+    </nav>
+  )}
+  <div class="main-frame">
+    <slot />
+  </div>
 </div>
 
 <style>

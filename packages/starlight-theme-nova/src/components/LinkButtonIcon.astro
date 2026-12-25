@@ -11,12 +11,10 @@ interface Props {
 const { icon } = Astro.props
 ---
 
-{
-  icon === 'right-arrow' ? (
-    <ArrowRightIcon class="block size-5 transition group-hover:translate-x-1" />
-  ) : icon === 'left-arrow' ? (
-    <ArrowLeftIcon class="block size-5 transition group-hover:-translate-x-1" />
-  ) : (
-    <Icon name={icon} size="1.25rem" />
-  )
-}
+{icon === 'right-arrow' ? (
+  <ArrowRightIcon class="block size-5 transition group-hover:translate-x-1" />
+) : icon === 'left-arrow' ? (
+  <ArrowLeftIcon class="block size-5 transition group-hover:-translate-x-1" />
+) : (
+  <Icon name={icon} size="1.25rem" />
+)}
