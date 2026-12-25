@@ -24,6 +24,8 @@
     "@ocavue/tsconfig": "^0.7.1",
     "@playwright/test": "^1.62.1",
     "@sindresorhus/slugify": "^3.0.1",
-    "astro-minify-html-swc": "^0.1.12"
+    "@types/node": "^24.0.0",
+    "astro-minify-html-swc": "^0.1.12",
+    "typescript": "^6.0.3"
   }
 }
