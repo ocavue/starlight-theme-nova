@@ -4,10 +4,8 @@ import Default from '@astrojs/starlight/components/MobileTableOfContents.astro'
 const { toc } = Astro.locals.starlightRoute
 ---
 
-{
-  toc && (
-    <div class="[&_nav]:backdrop-blur [&_summary]:border-b-(--sl-color-hairline)">
-      <Default />
-    </div>
-  )
-}
+{toc && (
+  <div class="[&_nav]:backdrop-blur [&_summary]:border-b-(--sl-color-hairline)">
+    <Default />
+  </div>
+)}
