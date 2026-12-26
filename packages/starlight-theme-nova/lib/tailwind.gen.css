@@ -360,6 +360,9 @@
   .transform {
     transform: var(--tw-rotate-x,) var(--tw-rotate-y,) var(--tw-rotate-z,) var(--tw-skew-x,) var(--tw-skew-y,);
   }
+  .cursor-pointer {
+    cursor: pointer;
+  }
   .nova-scroll-container {
     scrollbar-width: thin;
     scrollbar-color: var(--sl-color-gray-5) transparent;
@@ -399,9 +402,6 @@
   }
   .overflow-hidden {
     overflow: hidden;
-  }
-  .overflow-visible {
-    overflow: visible;
   }
   .overflow-x-auto {
     overflow-x: auto;
@@ -778,6 +778,12 @@
     .xl\:pl-6 {
       padding-left: calc(var(--spacing) * 6);
     }
+  }
+  .dark\:block:where([data-theme=dark], [data-theme=dark] *) {
+    display: block;
+  }
+  .dark\:hidden:where([data-theme=dark], [data-theme=dark] *) {
+    display: none;
   }
   .dark\:bg-gray-100:where([data-theme=dark], [data-theme=dark] *) {
     background-color: var(--color-gray-100);

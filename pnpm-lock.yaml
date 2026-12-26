@@ -245,9 +245,6 @@ importers:
       '@types/hast':
         specifier: ^3.0.5
         version: 3.0.5
-      astro-theme-toggle:
-        specifier: ^0.8.2
-        version: 0.8.2
       hast-util-is-element:
         specifier: ^3.0.0
         version: 3.0.0
@@ -260,6 +257,9 @@ importers:
       shiki-twoslash-renderer:
         specifier: ^0.3.5
         version: 0.3.5(typescript@6.0.3)
+      transition-theme-toggle:
+        specifier: ^0.2.0
+        version: 0.2.0(astro@7.3.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.3)(@types/node@24.13.3)(jiti@2.7.0)(yaml@2.9.0))
     devDependencies:
       '@astrojs/starlight':
         specifier: ^0.42.0
@@ -1891,9 +1891,6 @@ packages:
   astro-minify-html-swc@0.1.12:
     resolution: {integrity: sha512-gPwMuOTE9hLjhTb4HwDnVllgwrwi01YNUmvZ8pe+Foi5DoNb6n64KXOLCX5TIisG/BvqCt4uBRe9crJQJfj98Q==}
 
-  astro-theme-toggle@0.8.2:
-    resolution: {integrity: sha512-x6DKMc4V5q47s5Wc3tvC11Yhd9VFVA8XQflD23GX+BpdEIv2wLN0592wIllrCtrMgiv6TgdiVSruhx18qg2Qtw==}
-
   astro@7.3.1:
     resolution: {integrity: sha512-A/bJYHtc6n0UAdROY9W948fW6lX0pnUA+JWKW+IGCXRyDIGN2MsXC0OlS8onZGJjr+sv8htemwOc9W5PBRXCkw==}
     engines: {node: '>=22.12.0', npm: '>=9.6.5', pnpm: '>=7.1.0'}
@@ -3518,6 +3515,32 @@ packages:
   to-valid-identifier@1.0.0:
     resolution: {integrity: sha512-41wJyvKep3yT2tyPqX/4blcfybknGB4D+oETKLs7Q76UiPqRpUJK3hr1nxelyYO0PHKVzJwlu0aCeEAsGI6rpw==}
     engines: {node: '>=20'}
+
+  transition-theme-toggle@0.2.0:
+    resolution: {integrity: sha512-I7dQCIQCEKW/HZJkpXlEle0X2+b/uWwmhvkq/FCLUw8jnZf7PkNvyOg+XHUWxxmOMaBFqn2diMe/zQVKsZDEuQ==}
+    peerDependencies:
+      '@solidjs/web': ^2.0.0
+      astro: '>=4.0.0'
+      preact: '>=10.0.0'
+      react: '>=18.0.0'
+      solid-js: ^2.0.0
+      svelte: ^5.7.0
+      vue: '>=3.5.0'
+    peerDependenciesMeta:
+      '@solidjs/web':
+        optional: true
+      astro:
+        optional: true
+      preact:
+        optional: true
+      react:
+        optional: true
+      solid-js:
+        optional: true
+      svelte:
+        optional: true
+      vue:
+        optional: true
 
   trim-lines@3.0.1:
     resolution: {integrity: sha512-kRj8B+YHZCc9kQYdWfJB2/oUl9rA99qbowYYBtr4ui4mZyAQ2JpvVBd/6U2YloATfqBhBTSMhTpgBHtU0Mf3Rg==}
@@ -5390,8 +5413,6 @@ snapshots:
       '@ocavue/utils': 1.7.0
       '@swc/html': 1.15.43
       fast-glob: 3.3.3
-
-  astro-theme-toggle@0.8.2: {}
 
   astro@7.3.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.3)(@types/node@24.13.3)(jiti@2.7.0)(yaml@2.9.0):
     dependencies:
@@ -7395,6 +7416,10 @@ snapshots:
     dependencies:
       '@sindresorhus/base62': 1.0.0
       reserved-identifiers: 1.2.0
+
+  transition-theme-toggle@0.2.0(astro@7.3.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.3)(@types/node@24.13.3)(jiti@2.7.0)(yaml@2.9.0)):
+    optionalDependencies:
+      astro: 7.3.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.3)(@types/node@24.13.3)(jiti@2.7.0)(yaml@2.9.0)
 
   trim-lines@3.0.1: {}
 
