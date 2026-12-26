@@ -32,7 +32,7 @@
   "dependencies": {
     "@aria-ui/core": "^0.3.0",
     "@aria-ui/utils": "^0.2.0",
-    "@astrojs/markdown-satteri": "^0.4.0",
+    "@astrojs/markdown-satteri": "^0.5.0",
     "@pagefind/default-ui": "^1.5.2",
     "@shikijs/transformers": "^4.8.2",
     "@shikijs/twoslash": "^4.8.2",
