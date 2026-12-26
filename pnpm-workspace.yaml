@@ -7,3 +7,6 @@ allowBuilds:
   esbuild: false
 
 linkWorkspacePackages: deep
+
+minimumReleaseAgeExclude:
+  - transition-theme-toggle@0.2.0
