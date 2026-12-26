@@ -9,4 +9,9 @@ allowBuilds:
 linkWorkspacePackages: deep
 
 minimumReleaseAgeExclude:
+  - '@aria-ui/core@0.3.0'
+  - '@aria-ui/elements@0.3.0'
+  - '@aria-ui/utils@0.2.0'
+  - server-dom-shim@1.1.1
+  - shiki-twoslash-renderer@0.3.6
   - transition-theme-toggle@0.2.0
