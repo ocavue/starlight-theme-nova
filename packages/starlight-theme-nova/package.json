@@ -33,7 +33,7 @@
     "@aria-ui/core": "^0.3.0",
     "@aria-ui/utils": "^0.2.0",
     "@astrojs/markdown-satteri": "^0.4.0",
-    "@pagefind/default-ui": "^1.5.2",
+    "@pagefind/default-ui": "^1.6.0",
     "@shikijs/transformers": "^4.8.2",
     "@shikijs/twoslash": "^4.8.2",
     "@shikijs/types": "^4.8.2",
@@ -55,11 +55,11 @@
   "devDependencies": {
     "@astrojs/starlight": "^0.42.0",
     "@ocavue/tsconfig": "^0.7.1",
-    "@tailwindcss/cli": "^4.3.3",
-    "@tailwindcss/vite": "^4.3.3",
+    "@tailwindcss/cli": "^4.3.5",
+    "@tailwindcss/vite": "^4.3.5",
     "@types/node": "^24.0.0",
-    "astro": "^7.3.1",
-    "tailwindcss": "^4.3.3",
+    "astro": "^7.5.3",
+    "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3"
   }
 }
