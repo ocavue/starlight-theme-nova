@@ -53,7 +53,7 @@
     }
   },
   "devDependencies": {
-    "@astrojs/starlight": "^0.42.0",
+    "@astrojs/starlight": "^0.43.3",
     "@ocavue/tsconfig": "^0.7.1",
     "@tailwindcss/cli": "^4.3.3",
     "@tailwindcss/vite": "^4.3.3",
