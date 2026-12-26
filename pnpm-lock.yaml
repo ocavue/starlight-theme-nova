@@ -221,12 +221,6 @@ importers:
 
   packages/starlight-theme-nova:
     dependencies:
-      '@aria-ui/core':
-        specifier: ^0.3.0
-        version: 0.3.0
-      '@aria-ui/utils':
-        specifier: ^0.2.0
-        version: 0.2.0
       '@astrojs/markdown-satteri':
         specifier: ^0.4.0
         version: 0.4.0
