@@ -2,6 +2,7 @@
 @source '../src/**/*.astro';
 
 @custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+@custom-variant mobile-menu-open (body:has(#starlight__sidebar:popover-open) &);
 
 @theme {
   /* 

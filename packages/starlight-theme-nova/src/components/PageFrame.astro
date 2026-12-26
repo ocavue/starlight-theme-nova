@@ -10,16 +10,16 @@ const { hasSidebar } = Astro.locals.starlightRoute
     <nav
       class="sidebar print:hidden"
       aria-label={Astro.locals.t('sidebarNav.accessibleLabel')}
-      id="nova-sidebar-nav"
     >
       <div
+        popover
         id="starlight__sidebar"
         class:list={[
           'nova-scroll-container',
 
-          'invisible md:visible [body[data-mobile-menu-expanded]_&]:max-md:visible',
+          'md:block',
 
-          'fixed top-(--sl-nav-height) bottom-0 left-0 z-(--sl-z-index-menu) overflow-y-auto border-0 border-solid border-(--sl-color-hairline) bg-(--sl-color-black) max-md:w-full md:w-(--sl-sidebar-width) md:border-r',
+          'fixed top-(--sl-nav-height) right-auto bottom-0 left-0 z-(--sl-z-index-menu) m-0 h-auto overflow-y-auto border-0 border-solid border-(--sl-color-hairline) bg-(--sl-color-black) p-0 text-inherit max-md:w-full md:w-(--sl-sidebar-width) md:border-r',
         ]}
       >
         <div
