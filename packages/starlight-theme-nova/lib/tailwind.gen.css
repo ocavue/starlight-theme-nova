@@ -216,9 +216,6 @@
   }
 }
 @layer utilities {
-  .invisible {
-    visibility: hidden;
-  }
   .visible {
     visibility: visible;
   }
@@ -253,6 +250,9 @@
   }
   .right-2 {
     right: calc(var(--spacing) * 2);
+  }
+  .right-auto {
+    right: auto;
   }
   .bottom-0 {
     bottom: 0px;
@@ -326,6 +326,9 @@
   }
   .h-\(--sl-nav-height\) {
     height: var(--sl-nav-height);
+  }
+  .h-auto {
+    height: auto;
   }
   .h-full {
     height: 100%;
@@ -464,8 +467,14 @@
       background-color: color-mix(in oklab, var(--color-gray-100) 30%, transparent);
     }
   }
+  .bg-transparent {
+    background-color: transparent;
+  }
   .bg-white {
     background-color: var(--color-white);
+  }
+  .p-0 {
+    padding: 0px;
   }
   .p-1 {
     padding: var(--spacing);
@@ -557,6 +566,9 @@
   }
   .text-gray-700 {
     color: var(--color-gray-700);
+  }
+  .text-inherit {
+    color: inherit;
   }
   .text-white {
     color: var(--color-white);
@@ -700,8 +712,8 @@
     }
   }
   @media (width >= 50rem) {
-    .md\:visible {
-      visibility: visible;
+    .md\:block {
+      display: block;
     }
     .md\:flex {
       display: flex;
@@ -825,6 +837,15 @@
       display: none;
     }
   }
+  body:has(#starlight__sidebar:popover-open) .mobile-menu-open\:block {
+    display: block;
+  }
+  body:has(#starlight__sidebar:popover-open) .mobile-menu-open\:hidden {
+    display: none;
+  }
+  body:has(#starlight__sidebar:popover-open) .mobile-menu-open\:rotate-90 {
+    rotate: 90deg;
+  }
   .\[\&_nav\]\:backdrop-blur nav {
     --tw-backdrop-blur: blur(8px);
     -webkit-backdrop-filter: var(--tw-backdrop-blur,) var(--tw-backdrop-brightness,) var(--tw-backdrop-contrast,) var(--tw-backdrop-grayscale,) var(--tw-backdrop-hue-rotate,) var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,) var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,);
@@ -853,20 +874,6 @@
   }
   .\[\[rel\=\'prev\'\]\]\:flex-row-reverse:is([rel='prev']) {
     flex-direction: row-reverse;
-  }
-  body[data-mobile-menu-expanded] .\[body\[data-mobile-menu-expanded\]_\&\]\:block {
-    display: block;
-  }
-  body[data-mobile-menu-expanded] .\[body\[data-mobile-menu-expanded\]_\&\]\:hidden {
-    display: none;
-  }
-  body[data-mobile-menu-expanded] .\[body\[data-mobile-menu-expanded\]_\&\]\:rotate-90 {
-    rotate: 90deg;
-  }
-  @media (width < 50rem) {
-    body[data-mobile-menu-expanded] .\[body\[data-mobile-menu-expanded\]_\&\]\:max-md\:visible {
-      visibility: visible;
-    }
   }
   div[data-nova-code-container][data-nova-code-title] .\[div\[data-nova-code-container\]\[data-nova-code-title\]_\&\]\:block {
     display: block;

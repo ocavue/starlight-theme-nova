@@ -3,19 +3,13 @@ import MenuIcon from '../icons/lucide-menu.svg'
 import XIcon from '../icons/lucide-x.svg'
 ---
 
-<nova-mobile-menu-toggle
-  class="flex size-8 rounded-md p-2 text-(--sl-color-text) transition hover:bg-gray-400/30 focus-visible:outline-offset-1 active:scale-90 print:hidden"
+<button
+  class="flex size-8 cursor-pointer rounded-md border-0 bg-transparent p-2 text-(--sl-color-text) transition hover:bg-gray-400/30 focus-visible:outline-offset-1 active:scale-90 print:hidden"
   aria-label={Astro.locals.t('menuButton.accessibleLabel')}
-  aria-controls="starlight__sidebar"
+  popovertarget="starlight__sidebar"
 >
-  <div class="transition-transform [body[data-mobile-menu-expanded]_&]:rotate-90">
-    <MenuIcon class="block [body[data-mobile-menu-expanded]_&]:hidden" />
-    <XIcon class="hidden [body[data-mobile-menu-expanded]_&]:block" />
+  <div class="mobile-menu-open:rotate-90 transition-transform">
+    <MenuIcon class="mobile-menu-open:hidden block" />
+    <XIcon class="mobile-menu-open:block hidden" />
   </div>
-</nova-mobile-menu-toggle>
-
-<script>
-  import { register } from './mobile-menu-toggle'
-
-  register()
-</script>
+</button>
