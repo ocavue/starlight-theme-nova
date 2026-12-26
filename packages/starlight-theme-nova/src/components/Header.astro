@@ -27,19 +27,15 @@ const route = Astro.locals.starlightRoute
   >
     <SiteTitle />
   </div>
-  <nav
-    class="flex flex-1 flex-row gap-4 overflow-x-auto py-3 pr-4 pl-4 text-sm font-medium max-md:**:hidden xl:gap-6 xl:pl-6"
-  >
-    {
-      nav.map((item) => (
-        <a
-          class="-m-1.5 rounded-md p-1.5 text-(--sl-color-gray-3) no-underline hover:text-(--sl-color-white) focus-visible:outline-offset-0"
-          href={getI18nText(item.href, route)}
-        >
-          {getI18nText(item.label, route)}
-        </a>
-      ))
-    }
+  <nav class="flex flex-1 flex-row gap-4 overflow-x-auto py-3 pr-4 pl-4 text-sm font-medium max-md:**:hidden xl:gap-6 xl:pl-6">
+    {nav.map((item) => (
+      <a
+        class="-m-1.5 rounded-md p-1.5 text-(--sl-color-gray-3) no-underline hover:text-(--sl-color-white) focus-visible:outline-offset-0"
+        href={getI18nText(item.href, route)}
+      >
+        {getI18nText(item.label, route)}
+      </a>
+    ))}
   </nav>
   <div class="flex md:max-w-60 md:flex-1 print:hidden">
     <Search />
@@ -49,11 +45,9 @@ const route = Astro.locals.starlightRoute
     <LanguageSelect />
     <ThemeSelect />
   </div>
-  {
-    hasSidebar && (
-      <div class="flex items-center gap-2 md:hidden print:hidden">
-        <MobileMenuToggle />
-      </div>
-    )
-  }
+  {hasSidebar && (
+    <div class="flex items-center gap-2 md:hidden print:hidden">
+      <MobileMenuToggle />
+    </div>
+  )}
 </div>
