@@ -30,7 +30,7 @@
     "build:tailwindcss": "tailwindcss -i ./lib/tailwind.build.css -o ./lib/tailwind.gen.css"
   },
   "dependencies": {
-    "@astrojs/markdown-satteri": "^0.4.0",
+    "@astrojs/markdown-satteri": "^0.5.1",
     "@pagefind/default-ui": "^1.5.2",
     "@shikijs/transformers": "^4.8.2",
     "@shikijs/twoslash": "^4.8.2",
