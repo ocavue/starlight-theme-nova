@@ -55,7 +55,7 @@
     "@ocavue/tsconfig": "^0.7.1",
     "@tailwindcss/cli": "^4.3.3",
     "@tailwindcss/vite": "^4.3.3",
-    "@types/node": "^26.6.12",
+    "@types/node": "^24.0.0",
     "astro": "^7.5.5",
     "tailwindcss": "^4.3.3",
     "typescript": "^6.0.3"

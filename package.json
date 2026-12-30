@@ -29,7 +29,7 @@
     "@changesets/cli": "^3.2.0",
     "@ocavue/eslint-config": "^4.27.1",
     "@ocavue/tsconfig": "^0.7.1",
-    "@types/node": "^26.6.12",
+    "@types/node": "^24.0.0",
     "eslint": "^10.17.0",
     "oxfmt": "^0.85.0",
     "pkg-pr-new": "^0.0.96",
