@@ -31,7 +31,7 @@
     "@ocavue/tsconfig": "^0.7.1",
     "@types/node": "^24.0.0",
     "eslint": "^10.17.0",
-    "oxfmt": "^0.84.0",
+    "oxfmt": "^0.85.0",
     "pkg-pr-new": "^0.0.96",
     "turbo": "^2.11.18",
     "typescript": "^6.0.3"
