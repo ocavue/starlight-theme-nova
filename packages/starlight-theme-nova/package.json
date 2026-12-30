@@ -58,6 +58,6 @@
     "@types/node": "^26.6.12",
     "astro": "^7.3.1",
     "tailwindcss": "^4.3.3",
-    "typescript": "^6.0.3"
+    "typescript": "^7.1.2"
   }
 }
