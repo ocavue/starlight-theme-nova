@@ -246,8 +246,8 @@ importers:
         specifier: ^0.3.6
         version: 0.3.6(typescript@6.0.3)
       transition-theme-toggle:
-        specifier: ^0.4.0
-        version: 0.4.0
+        specifier: ^0.2.0
+        version: 0.2.0(astro@7.3.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.3)(@types/node@24.13.3)(jiti@2.7.0)(yaml@2.9.0))
     devDependencies:
       '@astrojs/starlight':
         specifier: ^0.42.0
@@ -3692,9 +3692,31 @@ packages:
     resolution: {integrity: sha512-41wJyvKep3yT2tyPqX/4blcfybknGB4D+oETKLs7Q76UiPqRpUJK3hr1nxelyYO0PHKVzJwlu0aCeEAsGI6rpw==}
     engines: {node: '>=20'}
 
-  transition-theme-toggle@0.4.0:
-    resolution: {integrity: sha512-Uv6JXMz5yJ8197wH4dMQ3RkZb/oBxdzdHJyNtMtPm5kVLzHQB2C1VFfAbAQ7MSo5W8j2dHElwfxDm+Oh+3lWjg==}
-    deprecated: This package is deprecated. Please use transition-theme instead.
+  transition-theme-toggle@0.2.0:
+    resolution: {integrity: sha512-I7dQCIQCEKW/HZJkpXlEle0X2+b/uWwmhvkq/FCLUw8jnZf7PkNvyOg+XHUWxxmOMaBFqn2diMe/zQVKsZDEuQ==}
+    peerDependencies:
+      '@solidjs/web': ^2.0.0
+      astro: '>=4.0.0'
+      preact: '>=10.0.0'
+      react: '>=18.0.0'
+      solid-js: ^2.0.0
+      svelte: ^5.7.0
+      vue: '>=3.5.0'
+    peerDependenciesMeta:
+      '@solidjs/web':
+        optional: true
+      astro:
+        optional: true
+      preact:
+        optional: true
+      react:
+        optional: true
+      solid-js:
+        optional: true
+      svelte:
+        optional: true
+      vue:
+        optional: true
 
   trim-lines@3.0.1:
     resolution: {integrity: sha512-kRj8B+YHZCc9kQYdWfJB2/oUl9rA99qbowYYBtr4ui4mZyAQ2JpvVBd/6U2YloATfqBhBTSMhTpgBHtU0Mf3Rg==}
@@ -7763,7 +7785,9 @@ snapshots:
       '@sindresorhus/base62': 1.0.0
       reserved-identifiers: 1.2.0
 
-  transition-theme-toggle@0.4.0: {}
+  transition-theme-toggle@0.2.0(astro@7.3.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.3)(@types/node@24.13.3)(jiti@2.7.0)(yaml@2.9.0)):
+    optionalDependencies:
+      astro: 7.3.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.3)(@types/node@24.13.3)(jiti@2.7.0)(yaml@2.9.0)
 
   trim-lines@3.0.1: {}
 
