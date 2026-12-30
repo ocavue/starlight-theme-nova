@@ -245,9 +245,9 @@ importers:
       shiki-twoslash-renderer:
         specifier: ^0.3.6
         version: 0.3.6(typescript@6.0.3)
-      transition-theme-toggle:
-        specifier: ^0.2.0
-        version: 0.2.0(astro@7.5.5(@types/node@24.19.5)(@typescript-eslint/types@8.79.0)(jiti@2.7.0)(yaml@2.9.0))
+      transition-theme:
+        specifier: ^0.10.0
+        version: 0.10.0(astro@7.5.5(@types/node@24.19.5)(@typescript-eslint/types@8.79.0)(jiti@2.7.0)(yaml@2.9.0))
     devDependencies:
       '@astrojs/starlight':
         specifier: ^0.43.4
@@ -3866,8 +3866,8 @@ packages:
     resolution: {integrity: sha512-41wJyvKep3yT2tyPqX/4blcfybknGB4D+oETKLs7Q76UiPqRpUJK3hr1nxelyYO0PHKVzJwlu0aCeEAsGI6rpw==}
     engines: {node: '>=20'}
 
-  transition-theme-toggle@0.2.0:
-    resolution: {integrity: sha512-I7dQCIQCEKW/HZJkpXlEle0X2+b/uWwmhvkq/FCLUw8jnZf7PkNvyOg+XHUWxxmOMaBFqn2diMe/zQVKsZDEuQ==}
+  transition-theme@0.10.0:
+    resolution: {integrity: sha512-mVW+iXEm1rP3c7qNA7hMQaanILgcq4OPQ3DBvNhc/7m+AKTgnXNdNCA335pE+f4s4Wwp+6uzO68mtjFDW9jIgg==}
     peerDependencies:
       '@solidjs/web': ^2.0.0
       astro: '>=4.0.0'
@@ -8283,7 +8283,7 @@ snapshots:
       '@sindresorhus/base62': 1.0.0
       reserved-identifiers: 1.2.0
 
-  transition-theme-toggle@0.2.0(astro@7.5.5(@types/node@24.19.5)(@typescript-eslint/types@8.79.0)(jiti@2.7.0)(yaml@2.9.0)):
+  transition-theme@0.10.0(astro@7.5.5(@types/node@24.19.5)(@typescript-eslint/types@8.79.0)(jiti@2.7.0)(yaml@2.9.0)):
     optionalDependencies:
       astro: 7.5.5(@types/node@24.19.5)(@typescript-eslint/types@8.79.0)(jiti@2.7.0)(yaml@2.9.0)
 

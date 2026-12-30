@@ -14,4 +14,3 @@ minimumReleaseAgeExclude:
   - '@aria-ui/utils@0.2.0'
   - server-dom-shim@1.1.1
   - shiki-twoslash-renderer@0.3.6
-  - transition-theme-toggle@0.2.0
