@@ -1,5 +1,16 @@
 # starlight-theme-nova
 
+## 0.13.0
+
+### Minor Changes
+
+- 64fd737: Open the mobile sidebar with the Popover API, as Starlight 0.42 does. A custom `Header` or `MobileMenuToggle` opens it with `popovertarget="starlight__sidebar"`. The theme no longer sets or reads `body[data-mobile-menu-expanded]`.
+
+### Patch Changes
+
+- e90eec0: Pressing Escape now closes an open Twoslash tooltip even when its trigger does not have focus.
+- aed8b25: Make the theme toggle accessible to screen readers.
+
 ## 0.12.3
 
 ### Patch Changes
